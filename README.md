@@ -1,3 +1,7 @@
+## Live presentation
+
+[Open THAWD | ذود](https://m-alasmary.github.io/THAWD-Inside-Intelligence/)
+
 # THAWD | ذود
 
 ## Present
